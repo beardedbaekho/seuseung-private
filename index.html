@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — 스승 · Seuseung</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 680px;
+      margin: 60px auto;
+      padding: 0 24px;
+      color: #1f2937;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; color: #111827; }
+    h2 { font-size: 17px; font-weight: 600; margin-top: 32px; margin-bottom: 8px; color: #111827; }
+    .meta { color: #6b7280; font-size: 13px; margin-bottom: 36px; }
+    p { margin-bottom: 14px; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 6px; }
+    a { color: #d97706; }
+    hr { border: none; border-top: 1px solid #e5e7eb; margin: 36px 0; }
+    .logo { font-size: 32px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+
+  <div class="logo">🎓</div>
+  <h1>스승 · Seuseung — Privacy Policy</h1>
+  <div class="meta">Last updated: May 2026</div>
+
+  <p>스승 (Seuseung) is a Chrome extension that helps you write better AI prompts by teaching you why improvements work. We are committed to being fully transparent about how the extension handles your data.</p>
+
+  <h2>What data we collect</h2>
+  <p>스승 collects <strong>no personal data</strong>. We do not collect your name, email address, IP address, or any information that identifies you as a person.</p>
+  <p>Each user is assigned a <strong>random anonymous ID</strong> generated locally on their device when the extension is first installed. This ID contains no personal information and is used only to track daily usage limits (free tier: 10 diagnoses/day).</p>
+
+  <h2>What happens when you analyse a prompt</h2>
+  <p>When you click "🎓 스승에게 배우기 · Teach me", your prompt text is sent to our secure proxy server, which forwards it to the Anthropic API to generate a diagnosis. Specifically:</p>
+  <ul>
+    <li>Your prompt text is transmitted to our proxy server over HTTPS.</li>
+    <li>The proxy immediately forwards it to the Anthropic API and returns the result.</li>
+    <li><strong>We do not log, store, or retain your prompt content on our servers.</strong></li>
+    <li>Your anonymous user ID is sent to track your daily usage count only.</li>
+    <li>Anthropic's privacy policy governs their handling of API requests: <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></li>
+  </ul>
+
+  <h2>Local storage</h2>
+  <p>스승 stores the following data <strong>locally on your device only</strong> using Chrome's built-in storage API:</p>
+  <ul>
+    <li>Your anonymous user ID</li>
+    <li>Your daily usage count (resets at midnight UTC)</li>
+    <li>Your Pro status (if you have upgraded)</li>
+  </ul>
+  <p>This data never leaves your browser and is never transmitted to us or any third party.</p>
+
+  <h2>Permissions used</h2>
+  <ul>
+    <li><strong>storage</strong> — to save your anonymous ID and daily usage count locally</li>
+    <li><strong>host_permissions (claude.ai, chatgpt.com, gemini.google.com)</strong> — to inject the 스승 button and panel into these AI chat interfaces</li>
+    <li><strong>host_permissions (proxy URL)</strong> — to connect to our secure proxy when analysing a prompt</li>
+  </ul>
+  <p>We do not request access to your browsing history, tabs, cookies, passwords, or any website content beyond the AI chat interfaces listed above.</p>
+
+  <h2>Payments</h2>
+  <p>Pro subscriptions are handled by <a href="https://polar.sh" target="_blank">Polar</a>, which acts as the Merchant of Record. Payment processing is handled by Stripe. We never see or store your credit card details. See <a href="https://polar.sh/legal/privacy" target="_blank">Polar's Privacy Policy</a> for details on payment data handling.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+    <li><strong>Anthropic API</strong> — processes your prompt text to generate the diagnosis. See <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic's Privacy Policy</a>.</li>
+    <li><strong>Polar</strong> — handles Pro subscription payments. See <a href="https://polar.sh/legal/privacy" target="_blank">Polar's Privacy Policy</a>.</li>
+    <li><strong>Railway</strong> — hosts our proxy server infrastructure. See <a href="https://railway.app/legal/privacy" target="_blank">Railway's Privacy Policy</a>.</li>
+  </ul>
+
+  <h2>Data retention</h2>
+  <p>Since we don't store your prompt content or personal data on our servers, there is nothing to delete. Local data (anonymous ID, usage count) can be cleared at any time by uninstalling the extension.</p>
+
+  <h2>Children's privacy</h2>
+  <p>스승 is not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we update this policy, we will update the "Last updated" date above. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this privacy policy? Contact us at: <a href="mailto:hello@seuseung.app">hello@seuseung.app</a></p>
+
+  <hr />
+  <p style="color:#9ca3af;font-size:13px">스승 · Seuseung is an independent tool and is not affiliated with Anthropic, OpenAI, or Google.</p>
+
+</body>
+</html>
